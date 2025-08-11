@@ -1,1 +1,1 @@
-print('Salutare')
+print('Ahoy!')
